@@ -1,0 +1,44 @@
+.head, .body, .foot, .sidebar, .content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color:rgb(18, 109, 104);
+    font-size: larger;
+    font-weight: bolder;
+    color: white;
+    font-family: sans-serif;
+}
+
+.sidebar{
+    width: 270px;
+    height: 450px;
+    margin-right: 15px;
+}
+.content{
+    width: 690px;
+    height: 450px;
+}
+
+.body{
+    background-color: unset;
+    border: none;
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+
+.out{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-top: 3%;
+}
+
+.foot{
+    height: 70px;
+    width: 980px;
+}
+.head{
+    width: 980px;
+    height: 140px;
+}

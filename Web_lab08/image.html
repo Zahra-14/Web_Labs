@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Image Gallery</title>
+</head>
+<style>
+    .thumbnail {
+    cursor: pointer;
+    margin: 5px;
+    border: 2px solid #ddd;
+}
+.thumbnail:hover {
+    border-color: black;
+}
+
+</style>
+<body>
+    <h2>Image Gallery</h2>
+    <img id="mainImage" src="car1.webp" width="400px">
+    <br>
+    <img class="thumbnail" src="car2.webp" width="100px" onclick="changeImage()">
+
+
+    <script>
+        function changeImage(image) {
+    document.getElementById("mainImage").src = image;
+}
+
+    </script>
+</body>
+</html>

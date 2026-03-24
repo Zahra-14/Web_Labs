@@ -1,0 +1,27 @@
+.first{
+    display: flex;
+    background-color: red;
+    height: 30px;
+    margin: 3% 10% 1% 10%;
+}
+
+.one, .two, .three,.four, .five, .six, .seven, .eight, .nine{
+    border: 1px solid red;
+    background-color: yellow;
+    height: 100%;
+    width: 100%;
+}
+
+.main,.second, .third, .fourth{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: red;
+    height: 550px;
+    margin: 0% 13% 0% 13%;
+    flex-direction: row;
+}
+.box1{
+    display: flex;
+}
+

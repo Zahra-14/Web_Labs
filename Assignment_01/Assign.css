@@ -1,0 +1,43 @@
+p{
+    text-align: center;
+    font-size:x-large;
+    font-weight: bold;
+    background:linear-gradient(lightgrey,white);
+    margin-bottom: 5px;
+}
+a{
+    position:fixed;
+    text-align: right;
+    right: 10px;
+    font-size: x-large;
+    font-weight: bold;
+    text-decoration: none;
+    margin-bottom: 5px;
+    color: blue;
+}
+.a,.b{
+    width: 1230px;
+}
+table{
+    border-collapse: collapse;
+    text-align: left;
+    width: 100%;
+}
+
+.area{
+    width: 99.5%;
+}
+.main{
+    border-bottom: 5px solid gray;
+}
+.name{
+    width: 15%;
+}
+.program{
+    width: 50%;
+
+}
+.grey{
+    background-color: rgb(233, 231, 231);
+}
+

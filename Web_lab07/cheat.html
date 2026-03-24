@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Javascript Buttons</title>
+    <style>
+        body {
+            background-color: lemonchiffon;
+            color: maroon;
+        }
+
+        .result {
+            font-size: 40px;
+            text-align: center;
+            height: 50px;
+            width: 80%;
+            border: 2px solid #ccc;
+            box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3);
+            margin-top: 10px;
+        }
+
+        .error {
+            color: red;
+        }
+    </style>
+</head>
+<body>
+    <label for="num1">Enter a Number</label>
+    <input id="num1" type="text" />
+    <button onclick="check()">Check</button>
+    <button onclick="resetFields()">Reset</button>
+    <div id="res" class=""></div>
+
+    <br><br>
+
+    <label for="rangeNum">Enter a Number (1-10)</label>
+    <input id="rangeNum" type="text" />
+    <button onclick="checkRange()">Submit</button>
+    <div id="rangeRes"></div>
+
+    <br><br>
+
+    <label for="textInput">Enter Text (Capital Start)</label>
+    <input id="textInput" type="text" />
+    <button onclick="checkText()">Submit</button>
+    <div id="textRes"></div>
+
+    <script lang="javascript">
+        function check() {
+            let e = document.getElementById("num1");
+            let e2 = document.getElementById("res");
+
+            if (isNaN(e.value)) {
+                e2.innerText = "Invalid number";
+                e2.className = "result error";
+            } else {
+                let num = parseInt(e.value);
+                if (num % 2 === 0) {
+                    e2.innerText = "The Number is Even";
+                    e2.className = "result";
+                    e2.style.color = "green";
+                } else {
+                    e2.innerText = "The Number is Odd";
+                    e2.className = "result";
+                    e2.style.color = "blue";
+                }
+            }
+        }
+
+        function resetFields() {
+            document.getElementById("num1").value = "";
+            document.getElementById("res").innerText = "";
+            document.getElementById("res").className = "";
+            document.getElementById("res").style.color = "";
+        }
+
+        function checkRange() {
+            let num = parseInt(document.getElementById("rangeNum").value);
+            let resultDiv = document.getElementById("rangeRes");
+
+            if (isNaN(num) || num < 1 || num > 10) {
+                resultDiv.innerText = "Number must be between 1 and 10";
+                resultDiv.className = "result error";
+            } else {
+                resultDiv.innerText = "Number is within range";
+                resultDiv.className = "result";
+                resultDiv.style.color = "purple";
+            }
+        }
+
+        function checkText() {
+            let text = document.getElementById("textInput").value;
+            let regex = /^[A-Z][a-zA-Z]+$/;
+            let resultDiv = document.getElementById("textRes");
+
+            if (regex.test(text)) {
+                resultDiv.innerText = "Valid data";
+                resultDiv.className = "result";
+                resultDiv.style.color = "orange";
+            } else {
+                alert("Invalid data. Must start with a capital letter.");
+                resultDiv.innerText = "";
+                resultDiv.className = "";
+                resultDiv.style.color = "";
+            }
+        }
+    </script>
+</body>
+</html>

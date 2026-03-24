@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task4</title>
+</head>
+<body>
+    <img id="myImage" src="car1.webp" alt="Original Image">
+
+<script>
+  const myImage = document.getElementById('myImage');
+  const originalSrc = myImage.src; 
+
+  myImage.addEventListener('mouseover', function() {
+    myImage.src = 'car2.webp'; 
+  });
+
+  myImage.addEventListener('mouseout', function() {
+    myImage.src = originalSrc; 
+  });
+</script>
+</body>
+</html>

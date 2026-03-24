@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript buttons</title>
+</head>
+<style>
+body {
+background-color: lemonchiffon;
+color: maroon;
+}
+.class1 {
+background-color: rgb(31, 185, 70);
+color: black;
+font-size: 40px;
+text-align: center;
+height: 50px;
+width: 80%;
+}
+.class2 {
+background-color: brown;
+color: cornsilk;
+font-size: 40px;
+text-align: center;
+height: 50px;
+width: 80%;
+}
+</style>
+<body>
+<label for="">Enter a Number</label>
+<input id="num1"type="number"/>
+<button class=""onclick="check()">Check</button>
+<button id="res" type="reset" onclick="Reset()">Reset</button>
+<p id="demo">Hi!</p>
+
+<script>
+function check() {
+    let e = document.getElementById("num1");
+    let e2 = document.getElementById("res");
+    var text;
+    if (isNaN(e.value)) {
+        e.innerText="Invalid number";
+        document.getElementById("demo").innerHTML = text;
+ 
+    } else {
+        
+        if (parseInt(e.value) % 2 === 0) {
+            e2.setAttribute("class", "class1");
+            e2.innerText = "The Number is Even";
+        } else {
+            e2.setAttribute("class", "class2");
+            e2.innerText = "The Number is Odd";
+        }
+    }
+}
+
+function Reset(){
+document.getElementById("num1").value='';
+
+}
+</script>
+</body>
+</html>

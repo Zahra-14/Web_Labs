@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity2</title>
+</head>
+<body>
+    <h2>Form Submission Example</h2>
+<form id="myForm">
+<label for="name">Enter your name:</label>
+<input type="text" id="name" name="name">
+<button type="submit">Submit</button>
+</form>
+<script>
+document.getElementById("myForm").addEventListener("submit",
+function (event) {
+
+let name = document.getElementById("name").value;
+if (name.trim() === "") {
+alert("Name field cannot be empty!");
+event.preventDefault(); // Stops form submission
+} else {
+alert("Form submitted successfully!");
+}
+});
+</script>
+</body>
+</html>

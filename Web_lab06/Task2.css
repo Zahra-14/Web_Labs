@@ -1,0 +1,41 @@
+.container{
+    align-items: center;
+    margin: 2% 10% 0% 10%;
+   
+}
+.main{
+    display: flex;
+    justify-content: center;
+    padding: 2%;
+    background: rgb(213,99,206);
+background: radial-gradient(circle, rgba(213,99,206,1) 20%, rgba(96,69,84,1) 71%, rgba(78,21,67,1) 96%);
+  }
+  .one{
+        font-size: 30px;
+        background: -webkit-linear-gradient(#89d3cf, #032d3a);
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
+        margin-right: 20%;
+        margin-left: 20%;
+        text-align: center;
+  }
+  img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+.project, #links, #experience {
+    margin-bottom: 20px;
+    border: 1px solid #ddd;
+    padding: 15px;
+    background:linear-gradient(rgb(129, 93, 129),rgb(236, 153, 122));
+}
+.blog-entry {
+    margin-top: 30px;
+    border: 1px solid #eee;
+    padding: 15px;
+}
+hr{
+    border: 3px solid black;
+}
+  
